@@ -25,8 +25,10 @@ I work on robotics, computer vision, and software development. I have authored a
   MIRU 2026 — 29th Meeting on Image Recognition and Understanding · **First author** · Presented in August 2026
 - **Comparison of NDWI Classification Methods for Detecting Small Water Bodies in UAV Multispectral Images**  
   MIRU 2026 — 29th Meeting on Image Recognition and Understanding · **Co-author** · Presented in August 2026
+- **Investigation of Conditions for Detecting Small, Shallow Water Bodies in UAV Multispectral Images for LSM**  
+  ViEW 2026 — Vision Engineering Workshop · **Co-author** · Presented on December 3, 2026 (IS2-25)
 - **Development of a YOLO Object Detection Model Using 3D-Printed Synthetic Mosquito Larvae**  
-  ViEW 2026 — Vision Engineering Workshop · **Co-author** · Manuscript submitted; presentation scheduled for December 2026
+  ViEW 2026 — Vision Engineering Workshop · **Co-author** · Presented on December 3, 2026 (IS2-26)
 
 *English paper titles are translations of the Japanese originals.*
 
