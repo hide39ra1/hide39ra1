@@ -10,7 +10,7 @@ I work on robotics, computer vision, and software development. I have authored a
 
 | Year | Competition | Result |
 | --- | --- | --- |
-| **2026** | 22nd All Japan Student Indoor Flying Robot Contest — Beginner Division | **Runner-up; Sumitomo Precision Products Award** (team: SIT-Optimus) |
+| **2026** | 22nd All Japan Student Indoor Flying Robot Contest — Beginner Division | **Runner-up; Sumitomo Precision Products Award** (team) |
 | **2025** | 12th Space Elevator Robot Competition — National Championship | **3rd place** (team) |
 | **2025** | 12th Space Elevator Robot Competition — Kanto Open | **1st place** (team) |
 | **2024** | 11th Space Elevator Robot Competition — National Championship, Global Junior/Senior High School Division | **National champion; Minister of Education, Culture, Sports, Science and Technology Award** (team) |
