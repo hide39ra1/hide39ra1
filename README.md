@@ -29,12 +29,14 @@ I work on robotics, computer vision, and software development. I have authored a
   ViEW 2026 — Vision Engineering Workshop · **Co-author** · Presented on December 3, 2026 (IS2-25)
 - **Development of a YOLO Object Detection Model Using 3D-Printed Synthetic Mosquito Larvae**  
   ViEW 2026 — Vision Engineering Workshop · **Co-author** · Presented on December 3, 2026 (IS2-26)
+- **UWB-FallNet26: Temporal Fall Detection in Continuous UWB Radar Streams**  
+  ABC 2027 — 9th International Conference on Activity and Behavior Computing · **Co-author (planned)** · Manuscript submitted · Presentation planned for January 2027
 - **A Mobile Robot Prototype for Portable Toilet Transport in Care Facilities** *(tentative title)*  
   2027 IEICE General Conference · **Co-author (planned)** · Presentation planned for March 2027
 
-*English paper titles are translations of the Japanese originals.*
+*English titles of Japanese-language papers are translations.*
 
-[MIRU 2026](https://miru-committee.github.io/miru2026/) · [ViEW 2026 program](https://www.tc-iaip.org/view/2026/program.html) · [IEICE General Conference 2027](https://www.ieice.org/jpn_r/activities/taikai/general/2027/)
+[MIRU 2026](https://miru-committee.github.io/miru2026/) · [ViEW 2026 program](https://www.tc-iaip.org/view/2026/program.html) · [ABC 2027](https://abc-research.github.io/) · [IEICE General Conference 2027](https://www.ieice.org/jpn_r/activities/taikai/general/2027/)
 
 ## Leadership & Experience
 
