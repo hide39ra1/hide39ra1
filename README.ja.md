@@ -29,8 +29,10 @@
   ViEW2026（ビジョン技術の実利用ワークショップ）・**共著者**・2026年12月3日発表（IS2-25）
 - **3Dプリンタ製疑似蚊幼虫を用いたYOLO物体検出モデルの構築**  
   ViEW2026（ビジョン技術の実利用ワークショップ）・**共著者**・2026年12月3日発表（IS2-26）
+- **介護施設内でのポータブルトイレ搬送を想定した移動ロボットの試作**（仮題）  
+  2027年電子情報通信学会総合大会（IEICE）・**共著予定**・2027年3月発表予定
 
-[MIRU2026公式サイト](https://miru-committee.github.io/miru2026/) · [ViEW2026公式プログラム](https://www.tc-iaip.org/view/2026/program.html)
+[MIRU2026公式サイト](https://miru-committee.github.io/miru2026/) · [ViEW2026公式プログラム](https://www.tc-iaip.org/view/2026/program.html) · [2027年電子情報通信学会総合大会公式サイト](https://www.ieice.org/jpn_r/activities/taikai/general/2027/)
 
 ## 役職・活動・実務経験
 
